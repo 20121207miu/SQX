@@ -1,5 +1,6 @@
 {
-  "version": "1.0.0",
-  "url": "https://github.com/20121207miu/SQX/releases/latest",
-  "notes": "first release"
+  "version": "1.0.1-beta.5",
+  "url": "https://github.com/20121207miu/SQX/releases/download/v1.01beta.5/AgentHQ-1.0.1-beta.5-setup.exe",
+  "macUrl": "https://github.com/20121207miu/SQX/releases/download/v1.01beta.5/agent-hq-mac.zip",
+  "notes": "向导 v2、日志页、联网搜索、命令执行、18 个技能、@所有人、Gemini 自动降级"
 }
