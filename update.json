@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1-beta.5",
-  "url": "https://github.com/20121207miu/SQX/releases/download/v1.01beta.5/AgentHQ-1.0.1-beta.5-setup.exe",
+  "version": "1.0.1-beta.6",
+  "url": "https://github.com/20121207miu/SQX/releases/download/v1.0.1beta.6/AgentHQ-1.0.1-beta.6-setup.exe",
   "macUrl": "https://github.com/20121207miu/SQX/releases/download/v1.01beta.5/agent-hq-mac.zip",
-  "notes": "向导 v2、日志页、联网搜索、命令执行、18 个技能、@所有人、Gemini 自动降级"
+  "notes": "接力支持两个协作者、加权投票、界面自检门禁、任务卡片文件块"
 }
